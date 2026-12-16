@@ -1,0 +1,14 @@
+/target
+**/*.rs.bk
+
+# Local state / screenshots produced while developing
+rustpad-state.json
+*.corrupt-*.json
+/shots
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
